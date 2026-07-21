@@ -1,0 +1,10 @@
+{
+  "ip": "8.8.8.8",
+  "isp": "Google LLC",
+  "country": "US",
+  "org": "Google Public DNS",
+  "open_ports": [80, 443],
+  "device_guess": "Web Server",
+  "risk_score": 2,
+  "severity": "Low"
+}
